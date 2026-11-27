@@ -31,6 +31,8 @@ See the [Weekend Schedule](schedule.md) for the Friday-to-Sunday sequence of eve
 
 - **Game order:** games are ordered by daylight and drinking level, with non-drinking games first. A solo game opens the day to establish initial rankings.
 - **Game setup:** each game has a game maker and two assigned setup players. Failing to help with your assigned setup is a 1-point penalty.
+    - Assignments are listed on each [year's page](../years/index.md) by **last year's finishing place** (for example, "2025 #4"), not by name. Replacements take over the assignment of the player they replace.
+- **Bonus points for helping out:** the game maker can award bonus points for initiative and help before or during the weekend (see [Scoring](scoring.md#bonus-points-for-helping-out)).
 - **Explanations:** each game is explained before play starts.
 - **Call your own fouls:** in contact games (football, handball and the like), there are no refs. You are responsible for calling your own fouls.
 
@@ -40,4 +42,5 @@ See the [Weekend Schedule](schedule.md) for the Friday-to-Sunday sequence of eve
 - [Scoring & Teams](scoring.md)
 - [Bonus Chugs & Beer Duels](bonus-chugs.md)
 - [Power Plays](power-plays.md)
+- [Costume Contest & Pictures](costume-contest.md)
 - [Tie Breaker & Last Place](tiebreaker-last-place.md)

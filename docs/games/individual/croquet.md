@@ -4,12 +4,18 @@
 | --- | --- |
 | **Format** | Individual |
 | **Rounds** | 2 heats of 5 players |
-| **Heats** | Hat draw |
+| **Heats** | Your [5v5 team](../../rules/scoring.md#picking-teams). The higher-ranked captain's team plays first |
 | **Points** | Standard solo: 1st 9, 2nd 8 … 9th 1, 10th 0 · IDP Max: 9 |
 | **Drinking** | No |
 | **Played** | Not yet (new for 2026) |
 
 Backyard croquet with the farm's set, using the standard 9-wicket layout.
+
+## Heats
+
+- Each heat is one **5v5 team**, playing every player for themself.
+- The **higher-ranked captain's team** (the captain who finished higher last year) plays the first heat.
+- **Scorekeeper:** one player from the other heat keeps score for everyone in the heat, counting each player's turns and tracking the order they finish.
 
 ## Setup
 
@@ -29,7 +35,7 @@ Set up the 9 wickets and 2 stakes in the standard double-diamond layout, using t
     - Play from a mallet head's length away from where your ball stopped.
 - Bonus strokes don't stack. If you earn more on a bonus stroke, the new ones replace what you had left.
 - **Out of bounds:** bring the ball back in a mallet head's length from where it went out.
-- **Finishing:** once you hit the starting stake, your ball is out of the game. The next players keep going until all 5 have finished or the heat ends.
+- **Finishing:** once you hit the starting stake, your ball is out of the game. The others keep going until all 5 have finished.
 
 ## Placement
 
@@ -40,4 +46,4 @@ Set up the 9 wickets and 2 stakes in the standard double-diamond layout, using t
 ## Supplies
 
 - The farm's croquet set (9 wickets, 2 stakes, mallets, balls)
-- Someone keeping a turn count for each player
+- A scorekeeper from the other heat, keeping a turn count for each player

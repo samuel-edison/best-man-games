@@ -18,6 +18,7 @@ The usual flow of the weekend. Exact times and the game lineup are on each [year
 ## Saturday: game day
 
 - **Sunrise:** wake up.
+- **[Costume contest and pictures](costume-contest.md)** to start the day, in the year's theme attire.
 - **Breakfast**, then get started on the games right away.
 - **Main competition:** play through the lineup, ordered by daylight and drinking level, non-drinking games first.
 - **Goal: all scored games finished before 5 PM.**

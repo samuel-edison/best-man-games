@@ -2,7 +2,7 @@
 
 ## Game formats
 
-Every game is one of three formats. Each format has a max of five games in a year.
+Every game is one of three formats.
 
 | Format | Shape |
 | --- | --- |
@@ -26,6 +26,10 @@ Each game awards about 45 total points, roughly 4.5 per player. Some games add b
 
 !!! note "Points can change by year"
     This is the system introduced in 2025. 2024 used a smaller scale (about 10 points per game). Each [year page](../years/index.md) lists the points actually used.
+
+## Bonus points for helping out
+
+Showing initiative and helping out before or during the weekend can earn bonus points. The game maker decides who gets them and how many.
 
 ## Picking teams
 

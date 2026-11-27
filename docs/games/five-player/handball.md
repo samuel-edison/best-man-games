@@ -26,7 +26,7 @@ Uses the shared 5v5 field. See **[Field Setup](field-setup.md)** for the diagram
 ### Moving with the ball
 
 - You may take **up to 3 steps** while holding the ball.
-- You may hold the ball for **up to 3 seconds**.
+- You may hold the ball for **up to 3 seconds**. The defense counts it out loud ("1 Mississippi, 2 Mississippi, 3 Mississippi"). Still holding at 3 is a turnover.
 - **No dribbling.** The grass makes it impractical, so pass instead. This is our change from standard handball.
 - Breaking the 3-step or 3-second rule is a turnover. The other team takes a free throw from that spot.
 
