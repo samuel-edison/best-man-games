@@ -4,12 +4,12 @@
 | --- | --- |
 | **Format** | Individual |
 | **Rounds** | Each player runs the course once |
-| **Points** | Standard solo: 1st 9, 2nd 8 … 9th 1, 10th 0 · IDP Max: 11 (with bonus) |
+| **Points** | Standard solo: 1st 9, 2nd 8 … 9th 1, 10th 0 · IDP Max: 9 |
 | **Drinking** | Light (missed beer pong cups) |
 | **Played** | 2024, 2025 |
 
 !!! note "Example course"
-    Each year, someone is assigned to design and build the course. The obstacles below are an example of how it might work, based on past years. The rules for running it (checkpoints, mess-ups, the bonus) apply to whatever course gets built.
+    Each year, someone is assigned to design and build the course. The obstacles below are an example of how it might work, based on past years. The rules for running it (checkpoints and mess-ups) apply to whatever course gets built.
 
 ## Rules
 
@@ -34,10 +34,6 @@ The course builder decides the actual obstacles and checkpoints. This one starts
 9. **Ping Pong Ball on Spoon:** carry it 10 feet. A drop is a mess-up.
 10. **Bell Ring:** ring the bell to stop the clock.
 
-## Bonus
-
-- 2 points for running the whole course without a mess-up. Doesn't apply to the slowest time, so going slow on purpose doesn't pay.
-
 ## Supplies
 
 - Dizzy bat and ball
@@ -49,7 +45,7 @@ The course builder decides the actual obstacles and checkpoints. This one starts
 - Spoon
 - Football and bottle bash target
 - Bell
-- Stopwatch, paper and pen (mess-up tally for the bonus)
+- Stopwatch
 
 ## Year notes
 
