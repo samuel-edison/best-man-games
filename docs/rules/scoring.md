@@ -38,12 +38,12 @@ Teams are picked once, on Friday night, using the **prior year's final rankings*
 ### 5-player teams (5 v 5)
 
 - The **top 2 players** from last year are the captains.
-- The two captains compete for **first pick** (see the [Weekend Schedule](schedule.md)).
+- The two captains play [one-on-one beer pong](tiebreaker-last-place.md#tie-breaker) on Friday night for **first pick**.
 - Players are picked in a **snake draft**:
 
 | Pick | Captain | Players taken |
 | --- | --- | --- |
-| 1 | Winner of the first-pick competition | 1 |
+| 1 | Winner of the first-pick beer pong game | 1 |
 | 2 | Other captain | 2 |
 | 3 | Winner | 2 |
 | 4 | Other captain | 2 |

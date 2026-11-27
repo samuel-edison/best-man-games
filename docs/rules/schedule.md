@@ -9,7 +9,7 @@ The usual flow of the weekend. Exact times and the game lineup are on each [year
 - **Warm-up games:** play a game or two to get the weekend started.
 - **Dinner** is served.
 - **Pick teams** using the prior year's final rankings:
-    - The **top two players** from last year compete to decide who gets **first pick** in the 5v5 snake draft.
+    - The **top two players** from last year play [one-on-one beer pong](tiebreaker-last-place.md#tie-breaker) to decide who gets **first pick** in the 5v5 snake draft.
     - Run the 5v5 draft and the 2v2 partner picks.
     - See [Picking teams](scoring.md#picking-teams) for how the draft works.
 - **Pick Power Plays:** last year's bottom 5 players each pick one [Power Play](power-plays.md) from the list. Last place picks first, then 9th, 8th, 7th, and 6th.
