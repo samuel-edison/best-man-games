@@ -38,16 +38,16 @@ Teams are picked once, on Friday night, using the **prior year's final rankings*
 ### 5-player teams (5 v 5)
 
 - The **top 2 players** from last year are the captains.
-- The two captains play [one-on-one beer pong](tiebreaker-last-place.md#tie-breaker) on Friday night for **first pick**.
+- The two captains play [one-on-one beer pong](tiebreaker-last-place.md#tie-breaker) on Friday night. The winner chooses whether to **pick first or second**.
 - Players are picked in a **snake draft**:
 
 | Pick | Captain | Players taken |
 | --- | --- | --- |
-| 1 | Winner of the first-pick beer pong game | 1 |
-| 2 | Other captain | 2 |
-| 3 | Winner | 2 |
-| 4 | Other captain | 2 |
-| 5 | Winner | 1 (last player) |
+| 1 | Captain picking first | 1 |
+| 2 | Captain picking second | 2 |
+| 3 | Captain picking first | 2 |
+| 4 | Captain picking second | 2 |
+| 5 | Captain picking first | 1 (last player) |
 
 - When a game gives an edge to "the lower-ranked captain" (batting first, making the first call), that means the captain who finished lower last year.
 

@@ -4,7 +4,7 @@
 
 If players are tied on total points at the end, they play **one-on-one beer pong**.
 
-The same game decides **first pick** in the 5v5 draft on Friday night, played by last year's top two players (see [Picking teams](scoring.md#picking-teams)).
+The same game decides who gets their **choice of first or second pick** in the 5v5 draft on Friday night, played by last year's top two players (see [Picking teams](scoring.md#picking-teams)).
 
 - Each player gets two shots per turn.
 - All other [Beer Pong](../games/two-player/beer-pong.md) rules apply.
