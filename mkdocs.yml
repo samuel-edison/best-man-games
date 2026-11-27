@@ -94,5 +94,6 @@ nav:
   - By Year:
       - years/index.md
       - "2026": years/2026.md
+      - 2026 Scoresheets: years/2026-scoresheets.md
       - "2025": years/2025.md
       - "2024": years/2024.md
