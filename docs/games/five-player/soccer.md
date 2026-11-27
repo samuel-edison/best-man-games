@@ -27,7 +27,7 @@ Uses the shared 5v5 field and the same goals as [Handball](handball.md). See **[
 - **Goal box** (the 5-yard end zone in front of each goal):
     - **Defense:** only one defending player can be in their own goal box at a time. A second defender in the box gives the other team a **penalty kick**.
     - **Offense:** attacking players can't enter the other team's goal box. Doing it gives the defending team a **penalty kick**.
-    - **Penalty kick:** from the penalty dot, 7 yards out from the center of the goal.
+    - **Penalty kick:** the opposing team of whoever broke the rule takes it, shooting from the penalty dot 7 yards out from the center of the goal they attack.
 - **Call your own fouls** (see [General Rules](../../rules/index.md#game-day-flow)).
 - **Kickoff:** from the center dot to start each half and after every goal. The team that was just scored on kicks off.
 - Two 12-minute halves. Switch ends at halftime. Most goals wins.
